@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Instituto Nacional de Estadística y Censos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+
+<header class="barra-gob">
+    <span>Gobierno de Ecuador</span>
+    <nav>
+        <a href="#">Presidencia</a>
+        <a href="#">Ministerios</a>
+        <a href="#">Transparencia</a>
+    </nav>
+</header>
+
+<!-- 🔹 AQUÍ VA LA IMAGEN DE FONDO -->
+<header class="encabezado"
+        style="
+            background-image: url('../Assets/header-ecuador.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        ">
+    <h1>Instituto Nacional de Estadística y Censos</h1>
+    <p>Información estadística oficial del Ecuador.</p>
+
+    <input type="checkbox" id="menu">
+    <label for="menu" class="menu-btn">☰ MENÚ</label>
+
+    <nav class="menu-principal">
+        <a href="#">Inicio</a>
+        <a href="#">Institucional</a>
+        <a href="#">Estadísticas</a>
+        <a href="#">Biblioteca</a>
+        <a href="#">Transparencia</a>
+        <a href="#">Noticias</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+
+    <section class="bloques-principales">
+
+        <article class="tarjeta grande azul">
+            <img src="../Assets/institucional.png" class="img-principal">
+            <h2>Institucional</h2>
+            <p>Información sobre la misión, visión, estructura y funciones del INEC.</p>
+            <a href="#">Ver más</a>
+        </article>
+
+        <article class="tarjeta grande amarilla">
+            <img src="../Assets/estadisticas.png" class="img-principal">
+            <h2>Estadísticas</h2>
+            <p>Datos sobre población, economía, educación, salud, ambiente y territorio.</p>
+            <a href="#">Ver estadísticas</a>
+        </article>
+
+    </section>
+
+    <aside class="columna-lateral">
+
+        <section class="panel">
+            <h2>Entérate</h2>
+
+            <div class="mini-tarjeta">
+                <img src="../Assets/mineria.png" class="img-mini">
+                <div>
+                    <h3>Minería ilegal</h3>
+                    <p>Denuncia actividades de minería ilegal.</p>
+                    <a href="#">Más información</a>
+                </div>
+            </div>
+
+            <div class="mini-tarjeta">
+                <img src="../Assets/comunidades.png" class="img-mini">
+                <div>
+                    <h3>Comunidades educativas seguras</h3>
+                    <p>Consulta información sobre seguridad educativa.</p>
+                    <a href="#">Más información</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ✅ VIDEOS DIRECTOS -->
+        <section class="panel">
+            <h2>Tu Gobierno informa</h2>
+
+            <div class="video">
+                <div class="video-box">
+                    <iframe
+                        src="https://www.youtube.com/embed/nymYiBhkDLU"
+                        title="Boletín estadístico"
+                        frameborder="0"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p>Boletín estadístico con información reciente.</p>
+            </div>
+
+            <div class="video">
+                <div class="video-box">
+                    <iframe
+                        src="https://www.youtube.com/embed/VtvsW4z8EUw"
+                        title="Indicadores económicos"
+                        frameborder="0"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p>Indicadores económicos relevantes para la ciudadanía.</p>
+            </div>
+        </section>
+
+    </aside>
+
+</main>
+
+<section class="barra-inferior">
+    <div>Contacto Ciudadano Digital</div>
+    <div>Portal Trámites Ciudadanos</div>
+    <div>Sistema Nacional de Información (SNI)</div>
+</section>
+
+<footer class="pie">
+    <p>Juan Larrea N15-36 y José Riofrío</p>
+    <p>Código Postal: 170402 / Quito - Ecuador</p>
+    <p>Teléfono: (593-2) 2232303 - 2232012 - 2232151</p>
+</footer>
+
+</body>
+</html>
